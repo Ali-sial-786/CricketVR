@@ -35,6 +35,8 @@ at the bottom of it with its buttons right under your bottom thumb.
 | File | What it is |
 | --- | --- |
 | `bat_handle.scad` | Parametric source (OpenSCAD 2021.01+). Every size is a named parameter. |
+| `3mf/cricketvr_bat_all_parts.3mf` | **Easiest:** all four parts laid out on one 256 × 256 mm plate (A1 / P2S), ready to slice. |
+| `3mf/cricketvr_fit_test.3mf` | The two fit-test rings on their own plate. |
 | `stl/handle.stl` | The handle, standing on its knob. |
 | `stl/frame.stl` | The controller frame, lying on its flat spine. |
 | `stl/bolt.stl` | The bolt that holds the handle on, head down. |
@@ -69,7 +71,11 @@ head_width      = 43;  // thickness of the head, side to side
 
 ## 2. Print
 
-Four parts, all PETG, no supports.
+Four parts, all PETG, no supports. Open `3mf/cricketvr_bat_all_parts.3mf`
+in Bambu Studio to get all four on one plate. Each part is its own object,
+so you can right-click the bolt and clip and set them to 100 % infill and 6
+walls. If you change the .scad file, run `npm run export-stl` and then
+`npm run make-3mf` to rebuild the 3MF files.
 
 | Setting | Bambu Lab A1 | Bambu Lab P2S |
 | --- | --- | --- |

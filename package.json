@@ -10,7 +10,8 @@
     "preview": "vite preview --host",
     "test": "node --test test/*.test.js",
     "export-stl": "node tools/export-stl.mjs",
-    "render-design": "node tools/render-design.mjs"
+    "render-design": "node tools/render-design.mjs",
+    "make-3mf": "python3 tools/make-3mf.py"
   },
   "dependencies": {
     "three": "0.187.0"
